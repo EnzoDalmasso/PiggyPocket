@@ -1,5 +1,7 @@
 # PiggyPocket
 
+**English** · [Español](#español)
+
 ![Unity](https://img.shields.io/badge/Unity-6000.3.5f2-000000?logo=unity)
 ![C#](https://img.shields.io/badge/C%23-scripting-239120?logo=csharp)
 ![Render Pipeline](https://img.shields.io/badge/URP-2D-blue)
@@ -288,3 +290,13 @@ Source code released under the [MIT License](LICENSE). Third-party assets keep t
 
 - GitHub: [@EnzoDalmasso](https://github.com/EnzoDalmasso)
 - Portfolio: [porfolio-enzo-dalmasso.vercel.app](https://porfolio-enzo-dalmasso.vercel.app/)
+
+---
+
+## Español
+
+Mini plataformas de acción 2D hecho con Unity 6 y Universal Render Pipeline (2D Renderer). El jugador recorre un nivel corto, junta monedas, rompe barriles con recompensas al azar y pelea o pisa enemigos.
+
+Lo hice como prototipo para el porfolio con dos objetivos: mecánicas de plataformas precisas y claras, y un código dividido en componentes chicos de una sola responsabilidad que se pueden reutilizar para nuevos enemigos, obstáculos y niveles. Incluye coyote time, combo de dos golpes, frames de invulnerabilidad, retroceso y efecto de veneno.
+
+**Tecnologías:** Unity 6, URP 2D, C#.
